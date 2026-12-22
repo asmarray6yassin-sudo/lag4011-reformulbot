@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>ReformulBot 2.0 • Atelier d’écoute active</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header><div class="head wrap">
+<button type="button" class="brand" data-act="home" aria-label="ReformulBot, accueil">
+<svg viewBox="0 0 42 42" width="42" height="42" fill="none" aria-hidden="true"><path d="M22 32H11l-7 5V14A10 10 0 0 1 14 4h12a9 9 0 0 1 9 9v10a9 9 0 0 1-9 9Z" fill="#00796a"/><path d="M19 34h13l7 5V23a7 7 0 0 0-7-7H20a7 7 0 0 0-7 7v4a7 7 0 0 0 6 7Z" fill="#f9b752" stroke="white" stroke-width="2.4"/><path d="M20 25h.2m5 0h.2m5 0h.2" stroke="#162f3a" stroke-width="3" stroke-linecap="round"/></svg>
+<span>Reformul<b>Bot</b><sup>2.0</sup></span></button>
+<nav id="nav" aria-label="Présentation"></nav>
+<div class="tools"><button id="theme" aria-label="Mode sombre" aria-pressed="false" data-act="theme" class="icon" title="Mode sombre"></button><button id="full" class="outline" data-act="full" title="Plein écran"></button><button class="icon" data-act="reset" id="reset" title="Effacer la session" aria-label="Effacer la session"></button></div>
+</div></header>
+<main id="main" class="wrap" tabindex="-1"></main>
+<footer><div class="wrap foot"><span>Mohamed Afrad <i>•</i> Abderhmane Affra <i>•</i> Yassine Asmarray</span><span>École Polytechnique Privée d’Agadir</span></div></footer>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<div id="notice" role="status" hidden></div>
+<script>
+@@ENGINE@@
+const corpus=@@DATA@@, jeux=@@TESTS@@, images=@@IMAGES@@;
+const classer=entrainer(corpus);
+@@CONTENT@@
+@@MEDIA@@
+@@SCRIPT@@
+</script>
+</body>
+</html>

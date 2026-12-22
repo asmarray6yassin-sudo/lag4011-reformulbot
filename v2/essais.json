@@ -1,0 +1,122 @@
+[
+  {
+    "phrase": "Tu as eu tort de promettre les deux livraisons.",
+    "attitude": "Évaluation"
+  },
+  {
+    "phrase": "Franchement, ta réaction en réunion est déplacée.",
+    "attitude": "Évaluation"
+  },
+  {
+    "phrase": "Tu n’es pas sérieuse de tout refaire cette nuit.",
+    "attitude": "Évaluation"
+  },
+  {
+    "phrase": "Bravo pour ta façon de présenter ces chiffres.",
+    "attitude": "Évaluation"
+  },
+  {
+    "phrase": "Tu exagères en disant que tout est perdu.",
+    "attitude": "Évaluation"
+  },
+  {
+    "phrase": "Au fond, tu espères impressionner le directeur.",
+    "attitude": "Interprétation"
+  },
+  {
+    "phrase": "À mon avis, tu évites ce chef pour ne pas perdre la face.",
+    "attitude": "Interprétation"
+  },
+  {
+    "phrase": "Tu cherches à éviter les critiques des autres.",
+    "attitude": "Interprétation"
+  },
+  {
+    "phrase": "Tu parles plus fort pour imposer ton point de vue.",
+    "attitude": "Interprétation"
+  },
+  {
+    "phrase": "Tu acceptes ces heures en plus par peur de déplaire.",
+    "attitude": "Interprétation"
+  },
+  {
+    "phrase": "Tiens bon, nous sommes tous derrière toi.",
+    "attitude": "Soutien"
+  },
+  {
+    "phrase": "Rassure-toi, une correction ne remet pas tout en cause.",
+    "attitude": "Soutien"
+  },
+  {
+    "phrase": "Je suis là pour toi après cette dispute.",
+    "attitude": "Soutien"
+  },
+  {
+    "phrase": "Même les plus expérimentés font des erreurs.",
+    "attitude": "Soutien"
+  },
+  {
+    "phrase": "Courage, cette présentation va bien se passer.",
+    "attitude": "Soutien"
+  },
+  {
+    "phrase": "Qui a validé ce planning hier ?",
+    "attitude": "Enquête"
+  },
+  {
+    "phrase": "Quel chiffre ton collègue a-t-il relevé ?",
+    "attitude": "Enquête"
+  },
+  {
+    "phrase": "De combien de jours le délai a-t-il été réduit ?",
+    "attitude": "Enquête"
+  },
+  {
+    "phrase": "Quand avez-vous rendez-vous pour en discuter ?",
+    "attitude": "Enquête"
+  },
+  {
+    "phrase": "Est-ce que tu as déjà présenté cette étude ?",
+    "attitude": "Enquête"
+  },
+  {
+    "phrase": "Je peux finir les vérifications avec toi.",
+    "attitude": "Solution"
+  },
+  {
+    "phrase": "Demande un échange au calme demain matin.",
+    "attitude": "Solution"
+  },
+  {
+    "phrase": "Tu veux que je prenne en charge la présentation ?",
+    "attitude": "Solution"
+  },
+  {
+    "phrase": "Tu pourrais illustrer ton calcul par un schéma.",
+    "attitude": "Solution"
+  },
+  {
+    "phrase": "Un coup de main pour les derniers tests ?",
+    "attitude": "Solution"
+  },
+  {
+    "phrase": "Tu te sens mise sous pression par ces deux livraisons, c’est bien ça ?",
+    "attitude": "Compréhension"
+  },
+  {
+    "phrase": "Quand tu dis que tu perds tes moyens, tu parles des questions imprévues ?",
+    "attitude": "Compréhension"
+  },
+  {
+    "phrase": "Si je comprends bien, tu voudrais expliquer ton désaccord sans te fâcher.",
+    "attitude": "Compréhension"
+  },
+  {
+    "phrase": "Tu as l’air soulagée d’avoir corrigé le tableau.",
+    "attitude": "Compréhension"
+  },
+  {
+    "phrase": "Ce nouveau délai te laisse peu de marge, si je te suis bien.",
+    "attitude": "Compréhension"
+  }
+]
