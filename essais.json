@@ -1,0 +1,20 @@
+[
+{"phrase":"Tu aurais dû le signaler hier.","attitude":"Évaluation"},
+{"phrase":"C’est ta faute si on est en retard.","attitude":"Évaluation"},
+{"phrase":"Bravo, encore une nuit blanche, tu gères super bien !","attitude":"Évaluation"},
+{"phrase":"Au fond, tu veux que le chef te félicite.","attitude":"Interprétation"},
+{"phrase":"Tu cherches à prouver que tu es indispensable.","attitude":"Interprétation"},
+{"phrase":"Tu as accepté ces tâches pour te rendre indispensable.","attitude":"Interprétation"},
+{"phrase":"Courage, on est avec toi !","attitude":"Soutien"},
+{"phrase":"Je crois en toi, Salma.","attitude":"Soutien"},
+{"phrase":"On est tous derrière toi.","attitude":"Soutien"},
+{"phrase":"Combien de tests te reste-t-il ?","attitude":"Enquête"},
+{"phrase":"Quand le chef t’a-t-il prévenue ?","attitude":"Enquête"},
+{"phrase":"La livraison est prévue pour demain matin ?","attitude":"Enquête"},
+{"phrase":"Demande au chef de décaler la démo.","attitude":"Solution"},
+{"phrase":"Pourquoi ne pas reporter les tests ?","attitude":"Solution"},
+{"phrase":"Tu veux que je prenne en charge la démo ?","attitude":"Solution"},
+{"phrase":"Tu te sens coincée entre les deux délais, c’est ça ?","attitude":"Compréhension"},
+{"phrase":"Quand tu dis « en parler », tu penses au chef ?","attitude":"Compréhension"},
+{"phrase":"Ces deux livraisons le même jour, ça fait beaucoup pour toi.","attitude":"Compréhension"}
+]

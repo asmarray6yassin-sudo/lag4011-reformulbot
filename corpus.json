@@ -1,0 +1,482 @@
+[
+  {
+    "attitude": "Évaluation",
+    "phrase": "Tu t’organises vraiment mal.",
+    "motif": "Jugement sur l’organisation"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "Tu aurais dû prévenir le chef plus tôt.",
+    "motif": "Reproche rétrospectif"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "Ce retard est de ta faute.",
+    "motif": "Attribution de faute"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "Tu exagères, ce ne sont que deux tickets.",
+    "motif": "Minimisation par jugement"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "Tu as eu tort de tout accepter.",
+    "motif": "Avis négatif sur un choix"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "Tu as bien fait de me le dire.",
+    "motif": "Approbation du comportement"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "C’est irresponsable de ne rien dire.",
+    "motif": "Jugement moral"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "Franchement, tu n’es pas professionnelle.",
+    "motif": "Jugement sur la personne"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "Tu as raison de refuser ce délai.",
+    "motif": "Approbation d’une décision"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "À ta place j’aurais honte de ce retard.",
+    "motif": "Reproche"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "Tu gères mal ton temps.",
+    "motif": "Jugement sur la gestion du temps"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "Tu te plains pour rien.",
+    "motif": "Dévalorisation"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "C’est une erreur de ne pas avoir demandé de l’aide.",
+    "motif": "Critique rétrospective"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "Ce n’est pas sérieux de laisser traîner ça.",
+    "motif": "Désapprobation"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "Bravo, tu as parfaitement géré la situation.",
+    "motif": "Éloge"
+  },
+  {
+    "attitude": "Évaluation",
+    "phrase": "Tu es trop lente sur ce projet.",
+    "motif": "Évaluation de la performance"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "Au fond, tu as peur de décevoir ton chef.",
+    "motif": "Attribution d’une peur implicite"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "En réalité, tu cherches à prouver ta valeur.",
+    "motif": "Intention supposée"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "Tu refuses de déléguer parce que tu ne fais confiance à personne.",
+    "motif": "Cause supposée"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "Ton problème, c’est le perfectionnisme.",
+    "motif": "Explication par un trait"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "Tu veux surtout plaire à tout le monde.",
+    "motif": "Motif supposé"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "C’est parce que tu manques de confiance en toi.",
+    "motif": "Cause psychologique supposée"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "Si tu acceptes tout, c’est pour éviter un conflit.",
+    "motif": "Lien causal ajouté"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "Tu cherches une excuse pour ne pas finir.",
+    "motif": "Intention prêtée"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "En fait, tu as besoin de reconnaissance.",
+    "motif": "Besoin supposé"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "Je pense que tu redoutes son regard sur toi.",
+    "motif": "Explication psychologique"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "Tu n’oses pas dire non car tu veux être appréciée.",
+    "motif": "Cause supposée"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "À mon avis, tu as peur de perdre ta place.",
+    "motif": "Motivation inférée"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "Tu fais ça pour impressionner l’équipe.",
+    "motif": "Intention supposée"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "Ce que tu veux vraiment, c’est une promotion.",
+    "motif": "Désir caché attribué"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "Derrière ce stress, il y a un besoin de contrôle.",
+    "motif": "Cause latente attribuée"
+  },
+  {
+    "attitude": "Interprétation",
+    "phrase": "C’est ton envie de tout contrôler qui te fatigue.",
+    "motif": "Explication causale ajoutée"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "Ne t’inquiète pas, ça va aller.",
+    "motif": "Réassurance"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "Courage, je suis avec toi.",
+    "motif": "Encouragement"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "Tu vas y arriver, je crois en toi.",
+    "motif": "Encouragement"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "Tout va bien se passer.",
+    "motif": "Réassurance"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "Je suis là pour toi.",
+    "motif": "Présence offerte"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "Ne t’en fais pas, on est tous passés par là.",
+    "motif": "Normalisation"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "Tu peux compter sur moi.",
+    "motif": "Solidarité"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "Tiens bon, tu n’es pas seule.",
+    "motif": "Réconfort"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "Ça va s’arranger, tu verras.",
+    "motif": "Réassurance"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "On est tous avec toi.",
+    "motif": "Solidarité"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "Je te soutiens quoi qu’il arrive.",
+    "motif": "Soutien explicite"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "Rassure-toi, le chef comprendra.",
+    "motif": "Réassurance"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "Garde espoir, ça ira mieux demain.",
+    "motif": "Encouragement"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "J’ai confiance en toi.",
+    "motif": "Marque de confiance"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "T’inquiète, on est une équipe.",
+    "motif": "Réassurance familière"
+  },
+  {
+    "attitude": "Soutien",
+    "phrase": "Ça arrive à tout le monde, ne culpabilise pas.",
+    "motif": "Normalisation"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Combien de tickets te reste-t-il ?",
+    "motif": "Quantité demandée"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Depuis quand travailles-tu le soir ?",
+    "motif": "Repère temporel demandé"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Qui t’a confié ces deux tâches ?",
+    "motif": "Identité demandée"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Qu’est-ce que le chef t’a dit exactement ?",
+    "motif": "Information nouvelle"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Quand dois-tu livrer le projet ?",
+    "motif": "Délai demandé"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Pourquoi tu n’as pas prévenu ton chef ?",
+    "motif": "Recherche de cause"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Comment as-tu réparti le travail ?",
+    "motif": "Méthode demandée"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Tu as déjà parlé au responsable ?",
+    "motif": "Vérification d’une action"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Est-ce que quelqu’un peut t’aider ?",
+    "motif": "Ressource recherchée"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Quel ticket prend le plus de temps ?",
+    "motif": "Priorité recherchée"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Tu as combien de jours de retard ?",
+    "motif": "Durée demandée"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Quels tests as-tu terminés ?",
+    "motif": "État d’avancement demandé"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Il reste quoi à faire ?",
+    "motif": "Travail restant demandé"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "À quelle heure est prévue la démo ?",
+    "motif": "Horaire demandé"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Qui d’autre est sur le projet ?",
+    "motif": "Composition de l’équipe"
+  },
+  {
+    "attitude": "Enquête",
+    "phrase": "Est-ce la première fois que ça arrive ?",
+    "motif": "Antécédent recherché"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Tu devrais en parler au chef.",
+    "motif": "Conseil explicite"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Demande un délai supplémentaire.",
+    "motif": "Action à l’impératif"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "À ta place, je déléguerais les tests.",
+    "motif": "Recommandation"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Il faut revoir tes priorités.",
+    "motif": "Prescription"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Commence par le ticket le plus urgent.",
+    "motif": "Instruction"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Pourquoi ne pas demander de l’aide ?",
+    "motif": "Conseil sous forme de question"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Parle au chef de projet dès ce matin.",
+    "motif": "Action proposée"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "On pourrait répartir le travail entre nous.",
+    "motif": "Proposition d’action collective"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Je te conseille de finir la démo en premier.",
+    "motif": "Conseil explicite"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Fais une liste de tes tâches.",
+    "motif": "Instruction"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Tu dois apprendre à dire non.",
+    "motif": "Prescription"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Essaie de reporter la livraison.",
+    "motif": "Suggestion"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Prends une pause avant de continuer.",
+    "motif": "Instruction"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Et si on demandait un renfort à l’équipe ?",
+    "motif": "Suggestion interrogative"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Préviens ton responsable tout de suite.",
+    "motif": "Recommandation"
+  },
+  {
+    "attitude": "Solution",
+    "phrase": "Je peux prendre les tests à ta place.",
+    "motif": "Offre d’action concrète"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Si je comprends bien, les deux délais te mettent sous pression.",
+    "motif": "Résumé"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Tu te sens débordée, c’est ça ?",
+    "motif": "Reflet"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Tu as l’air épuisée par ces soirées de travail.",
+    "motif": "Reflet"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "J’ai l’impression que tu te sens coincée.",
+    "motif": "Reflet"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Ça te pèse de devoir tout finir demain.",
+    "motif": "Reflet"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Tu sembles inquiète à l’idée de ne pas finir.",
+    "motif": "Reflet"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "En résumé, tu travailles tard et tu crains le retard.",
+    "motif": "Résumé"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Tu as deux livraisons demain et tu hésites à prévenir le chef, c’est bien ça ?",
+    "motif": "Résumé"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Ce que j’entends, c’est que tu voudrais pouvoir en parler.",
+    "motif": "Reflet"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Quand tu dis que tu bloques, tu parles de la discussion avec le chef ?",
+    "motif": "Clarification"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Tu veux dire que le plus dur, c’est de lui annoncer le retard ?",
+    "motif": "Clarification"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Si je te suis, tu hésites entre finir les tests et préparer la démo.",
+    "motif": "Résumé"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Par « trop », tu veux dire trop de tâches pour ce délai ?",
+    "motif": "Clarification"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Autrement dit, tu as déjà travaillé tard sans pouvoir tout finir.",
+    "motif": "Résumé"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Est-ce que j’ai bien compris ce qui te pèse ? Tu redoutes surtout sa réaction ?",
+    "motif": "Clarification"
+  },
+  {
+    "attitude": "Compréhension",
+    "phrase": "Tu te sens sous pression avec ces deux échéances, je me trompe ?",
+    "motif": "Reflet"
+  }
+]
